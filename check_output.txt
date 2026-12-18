@@ -1,0 +1,13 @@
+n=m=1, 4 equal branches; F=0.872677996250, trace error=0.713644179546
+Missing branch breaks completeness; a missing parity swap reduces branch overlap to zero.
+G=1.169925001442, H=0.918295834054, J=0.991945134233, c=0.251629167388, 1/H=1.088973686818
+94 direct type optimizations including both switches OK
+input/target=0.500000000 silent exponent=0.669925001
+input/target=0.918295834 silent exponent=0.251629167
+input/target=0.940000000 silent exponent=0.230793934
+input/target=0.980000000 silent exponent=0.200219602
+input/target=1.000000000 silent exponent=0.196478673
+300 complex product/tilt tests; 20 complete sign ensembles; 90 code and polar checks
+s=-0.3: (9) at 10^5,10^7,10^9: [0.467329 0.288333 0.26554 ]; Gaussian bound 0.262259
+s=+0.0: (9) at 10^5,10^7,10^9: [0.710691 0.530953 0.504008]; Gaussian bound 0.500000
+s=+0.3: (9) at 10^5,10^7,10^9: [0.883585 0.762477 0.740986]; Gaussian bound 0.737741

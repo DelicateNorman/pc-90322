@@ -1,0 +1,1 @@
+[PASS] VALID finite-n CPTP product-Kraus protocol: n=1, m=1 (r=1.000000), comp_err=6.71e-16, ||sigma - W^{otimes 1}||_1=0.7136441795, fidelity=0.8726779962
